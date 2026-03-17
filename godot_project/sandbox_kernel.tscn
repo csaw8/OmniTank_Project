@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://coy5w28fl7igq"]
+
+[ext_resource type="Script" uid="uid://b4e861pwh8aom" path="res://sandbox_kernel.gd" id="1_isk55"]
+
+[node name="SandboxKernel" type="SandboxKernel" unique_id=669713889]
+position = Vector2(1156, 649)
+script = ExtResource("1_isk55")

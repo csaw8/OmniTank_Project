@@ -1,0 +1,41 @@
+# =========================
+# Godot 引擎缓存
+# =========================
+.godot/
+# 忽略导出的游戏包
+export_presets.cfg
+*.apk
+*.exe
+*.pck
+
+# =========================
+# C++ 编译生成的中间件与垃圾文件
+# =========================
+*.obj
+*.exp
+*.lib
+*.ilk
+*.pdb
+.sconsign.dblite
+
+# =========================
+# 忽略巨大的底层依赖库 (我们只保留源码，换电脑后重新 scons 即可)
+# =========================
+cpp_engine/godot-cpp/bin/
+cpp_engine/godot-cpp/gen/
+
+# 忽略我们自己编译出的 DLL (动态链接库应由本地编译生成)
+godot_project/bin/*.dll
+godot_project/bin/*.lib
+# 确保排除规则不影响我们的配置文件
+!godot_project/bin/omnitank.gdextension
+
+# =========================
+# 编辑器与系统文件
+# =========================
+.vscode/
+.idea/
+*.suo
+*.user
+.DS_Store
+Thumbs.db
