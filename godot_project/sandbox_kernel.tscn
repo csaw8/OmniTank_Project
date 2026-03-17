@@ -2,6 +2,13 @@
 
 [ext_resource type="Script" uid="uid://b4e861pwh8aom" path="res://sandbox_kernel.gd" id="1_isk55"]
 
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_isk55"]
+size = Vector2(100, 100)
+
 [node name="SandboxKernel" type="SandboxKernel" unique_id=669713889]
-position = Vector2(1156, 649)
+position = Vector2(577, 322)
 script = ExtResource("1_isk55")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=414635627]
+position = Vector2(-290, -91)
+texture = SubResource("PlaceholderTexture2D_isk55")
